@@ -1,0 +1,14 @@
+# Manipulacion y analisis de datos
+pandas
+numpy
+
+# Visualizacion de datos
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Entorno de notebooks
+jupyter
+ipykernel
