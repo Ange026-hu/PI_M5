@@ -1,14 +1,15 @@
-# Manipulacion y analisis de datos
 pandas
 numpy
-
-# Visualizacion de datos
-matplotlib
-seaborn
-
-# Machine Learning
-scikit-learn
-
-# Entorno de notebooks
+openpyxl
+python-dotenv
+db-dtypes
 jupyter
+notebook
 ipykernel
+seaborn
+ipywidgets
+scikit-learn
+xgboost
+pydantic
+fastapi
+uvicorn[standard]
